@@ -7,8 +7,7 @@ Researcher, Autonomous Driving, Phenikaa-X, Viet Nam (2025 – present)
 - Intern, Phenikaa-X (2025)
 
 ## Education
-- University of Transport and Communications, Viet Nam
-  Information Technology (2022 – 2026)
+- Information Technology, University of Transport and Communications, Viet Nam (2022 – 2026)
 
 ## Contact
 loipd@phenikaa-x.com
